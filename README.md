@@ -13,7 +13,7 @@ Gaussian_Elimination_Animation/
 ├── storyboard.md                 # Visual and mathematical scene plan
 ├── assets/                       # Supporting project assets directory
 └── output/
-    └── GaussianElimination.mp4   # Final rendered 1080p MP4 video (silent, for voice-over)
+    └── GaussianElimination.mp4  
 ```
 
 ## Prerequisites
